@@ -1,0 +1,6 @@
+import './commands/common.commands'
+import './commands/login.commands'
+import './commands/catalog.commands'
+import './commands/product.commands'
+import './commands/cart.commands'
+import './commands/menu.commands'

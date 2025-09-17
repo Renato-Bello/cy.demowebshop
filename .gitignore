@@ -1,0 +1,49 @@
+# === Node & logs ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# === Yarn Berry (PnP) ===
+# Ignore generated caches/unplugged, but keep releases/plugins/sdks/patches/versions tracked.
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/patches
+!.yarn/versions
+
+# Keep Yarn config & PnP files tracked
+!.yarnrc.yml
+!.pnp.cjs
+!.pnp.loader.mjs
+
+# === Cypress artifacts ===
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# === Reports / coverage (descomente os que usar) ===
+# mochawesome-report/
+# allure-results/
+# allure-report/
+# cypress/reports/
+# junit.xml
+# coverage/
+
+# === Env / secrets ===
+.env
+*.env
+cypress.env.json
+
+# === Editor / OS ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# === Build / dist (se houver) ===
+dist/
+build/
